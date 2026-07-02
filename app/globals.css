@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --voltify-blue: #0040ff;
+}
+
+body {
+  @apply min-h-screen bg-slate-50 text-slate-900 antialiased transition-colors;
+}
+
+html.dark body {
+  @apply bg-slate-950 text-slate-100;
+}

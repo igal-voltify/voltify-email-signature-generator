@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1584" height="397" viewBox="0 0 1584 397">
+  <title>Voltify LinkedIn banner 1584x397</title>
+  <defs>
+    <clipPath id="trainStrip">
+      <rect x="0" y="220" width="1584" height="125"/>
+    </clipPath>
+    <style type="text/css">
+      .sans { font-family: Poppins, Montserrat, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1584" height="397" fill="#FFFFFF"/>
+
+  <!-- Name: x=85 y=70, 52px bold -->
+  <text class="sans" x="85" y="70" font-size="52" font-weight="700" dominant-baseline="hanging">
+    <tspan fill="#0042FD">Matan</tspan><tspan fill="#000000">Kintzlinger</tspan>
+  </text>
+
+  <!-- Title: y=140, ~22px -->
+  <text class="sans" x="85" y="140" font-size="22" font-weight="600" fill="#0042FD" dominant-baseline="hanging">Head of Software</text>
+
+  <!-- Contact: y=185, ~18px -->
+  <text class="sans" x="85" y="185" font-size="18" font-weight="600" dominant-baseline="hanging">
+    <tspan fill="#000000">+972 (52) 249 1312 | www.</tspan>
+    <tspan fill="#0042FD" font-weight="700">voltify</tspan>
+    <tspan fill="#000000">.com</tspan>
+    <tspan fill="#000000"> | </tspan>
+  </text>
+
+  <!-- LinkedIn square #0A66C2 -->
+  <g transform="translate(468, 184)">
+    <rect width="22" height="22" rx="3" fill="#0A66C2"/>
+    <text x="11" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">in</text>
+  </g>
+
+  <!-- Logo region x=1100..1525 y=65..116 -->
+  <image
+    xlink:href="voltify-logo.png"
+    href="voltify-logo.png"
+    x="1100"
+    y="65"
+    width="425"
+    height="51"
+    preserveAspectRatio="xMidYMid meet"
+  />
+
+  <!-- Train strip y=220..345 -->
+  <g clip-path="url(#trainStrip)">
+    <image
+      xlink:href="train-banner.png"
+      href="train-banner.png"
+      x="0"
+      y="200"
+      width="1584"
+      height="180"
+      preserveAspectRatio="xMidYMid slice"
+    />
+  </g>
+  <line x1="0" y1="335" x2="1584" y2="335" stroke="#C8C8C8" stroke-width="2"/>
+</svg>
